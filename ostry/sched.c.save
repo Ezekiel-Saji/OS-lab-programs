@@ -1,0 +1,67 @@
+void srtf(process p[],int n)
+{
+int count=0,time,mintime=1000000;
+
+while(count<n)
+{
+for(int i=0;i<n;i++)
+{
+if(p.artime<=time && p.remtime>0;p.remtime<mintime)
+{
+mintime=p[i].remtime;
+idx=i;
+}
+}
+if(idx==-1)
+{
+time++;
+continue;
+}
+if(p[idx].started==0)
+{
+p[idx].rt=time-p[idx].artime;
+p[idx].started=1;
+}
+p[idx].remtime--;
+time++;
+if(p[idx].remtime==0)
+{
+p[idx].ct=time;
+p[idx].tat=p[idx].ct-p[idx].artime;
+p[idx].wt=p[idx].tat-p[idx].btime;
+completed++;
+
+}
+
+}
+
+
+void priority(process p[],int n)
+{
+int max=0;
+int time=0;
+while(completed<n)
+{
+for(i=0;i<n;i++)
+{
+if(p[i].artime<=time && p[i].priority>max && p[i].completed==0)
+{
+maxp=p[i].priority;
+idx=i;
+}
+}
+if(idx==-1)
+{
+time++;
+continue;
+}
+p[idx].rt=time;
+time=p[idx].btime;
+p[idx].ct=time;
+p[idx].tat=p[idx].ct-artime
+p.wt= tat - btime;
+
+
+}
+
+}
